@@ -30,11 +30,11 @@ DELETE `/api/projects/:projectId`
 * Deletes a project
 Tasks
 
-GET /api/projects/:projectId/tasks
+GET `/api/projects/:projectId/tasks`
 * Returns the information for all tasks within a project
-POST /api/projects/:projectId/tasks
+POST `/api/projects/:projectId/tasks`
 * Creates a new task
-PUT /api/taks/:taskId
+PUT `/api/taks/:taskId`
 * Edits the information for one task
-DELETE /api/task/:taskId
+DELETE `/api/task/:taskId`
 * Deletes a task
