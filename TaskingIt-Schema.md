@@ -2,7 +2,7 @@
 
 Backend Routes
 
-Users
+## Users
 
 `GET /api/users/`
 * Returns the information for all users
@@ -22,7 +22,8 @@ Sessions
 
 `DELETE /api/auth/`
 * Logs out a user
-Projects
+
+## Projects
 
 `GET /api/projects/:userId`
 * Returns all projects by the user
@@ -35,7 +36,8 @@ Projects
 
 `DELETE /api/projects/:projectId`
 * Deletes a project
-Tasks
+
+## Tasks
 
 `GET /api/projects/:projectId/tasks`
 * Returns the information for all tasks within a project
