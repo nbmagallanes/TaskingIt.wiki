@@ -4,37 +4,47 @@ Backend Routes
 
 Users
 
-GET `/api/users/`
+`GET /api/users/`
 * Returns the information for all users
-GET `/api/users/:id`
+
+`GET /api/users/:id`
 * Returns the information for one user
 Sessions
 
-GET `/api/auth/`
+`GET /api/auth/`
 * Returns the information for the logged in user
-POST `/api/auth/signup`
+
+`POST /api/auth/signup`
 * Signs a new user up
-POST `/api/auth/login`
+
+`POST /api/auth/login`
 * Logs in a user
-DELETE `/api/auth/`
+
+`DELETE /api/auth/`
 * Logs out a user
 Projects
 
-GET `/api/projects/:userId`
+`GET /api/projects/:userId`
 * Returns all projects by the user
-POST `/api/projects/`
+
+`POST /api/projects/`
 * Creates a new project
-GET `/api/projects/:projectId`
+
+`GET /api/projects/:projectId`
 * Returns the information for one project including the tasks
-DELETE `/api/projects/:projectId`
+
+`DELETE /api/projects/:projectId`
 * Deletes a project
 Tasks
 
-GET `/api/projects/:projectId/tasks`
+`GET /api/projects/:projectId/tasks`
 * Returns the information for all tasks within a project
-POST `/api/projects/:projectId/tasks`
+
+`POST /api/projects/:projectId/tasks`
 * Creates a new task
-PUT `/api/taks/:taskId`
+
+`PUT /api/taks/:taskId`
 * Edits the information for one task
-DELETE `/api/task/:taskId`
+
+`DELETE /api/task/:taskId`
 * Deletes a task
